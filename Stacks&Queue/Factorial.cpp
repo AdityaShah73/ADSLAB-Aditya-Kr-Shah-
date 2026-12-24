@@ -12,3 +12,5 @@ int main() {
     cout<<fact(n)<<endl;
 
 }
+
+// Factorial 
