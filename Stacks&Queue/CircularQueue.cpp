@@ -1,4 +1,4 @@
-```cpp
+
 // Program of array implementation of Circular Queue
 
 #include <bits/stdc++.h>
@@ -101,4 +101,3 @@ int main() {
 
     return 0;
 }
-```
